@@ -1,0 +1,92 @@
+[
+  {
+    "sku": "demo101",
+    "color": "White",
+    "expected": "matched",
+    "id": "P1"
+  },
+  {
+    "sku": "DEMO-101",
+    "color": "black",
+    "expected": "matched",
+    "id": "P2"
+  },
+  {
+    "sku": "DEMO-101",
+    "color": "red",
+    "expected": "no_match",
+    "id": null
+  },
+  {
+    "sku": "DEMO-101",
+    "color": "",
+    "expected": "manual_review",
+    "id": null
+  },
+  {
+    "sku": "UNKNOWN",
+    "color": "white",
+    "expected": "no_match",
+    "id": null
+  },
+  {
+    "sku": "DEMO-202",
+    "color": "Merah",
+    "expected": "matched",
+    "id": "P3"
+  },
+  {
+    "sku": "DEMO-202",
+    "color": "blue",
+    "expected": "manual_review",
+    "id": null
+  },
+  {
+    "sku": " DEMO-101 ",
+    "color": " PUTIH ",
+    "expected": "matched",
+    "id": "P1"
+  },
+  {
+    "sku": "demo-101",
+    "color": "HITAM",
+    "expected": "matched",
+    "id": "P2"
+  },
+  {
+    "sku": "DEMO-202",
+    "color": "white",
+    "expected": "no_match",
+    "id": null
+  },
+  {
+    "sku": "",
+    "color": "white",
+    "expected": "manual_review",
+    "id": null
+  },
+  {
+    "sku": "---",
+    "color": "white",
+    "expected": "manual_review",
+    "id": null
+  },
+  {
+    "sku": "DEMO-202",
+    "color": null,
+    "expected": "manual_review",
+    "id": null
+  },
+  {
+    "sku": "DEMO-101",
+    "color": "purple",
+    "expected": "manual_review",
+    "id": null
+  },
+  {
+    "sku": "demo 202",
+    "color": "RED",
+    "expected": "matched",
+    "id": "P3"
+  }
+]
